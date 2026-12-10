@@ -3,3 +3,9 @@
 </p>
 
 ---
+---
+## Conquistas
+ <img src="./assets/conquistas.png" width="700"/>
+
+
+---
